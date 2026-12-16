@@ -1,0 +1,63 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/SV_VERIFIFCATION/AddSub4_Verification_Lab1/add_sub_project/sim
+T_opt
+Z1 !s110 1797409019
+V]UYj29o0z1zEVgW>:jVZl2
+04 24 4 work tb_add_sub_plan_coverage fast 0
+=1-900f0c47b101-6b2248fb-28b-5f9c
+o-quiet -auto_acc_if_foreign -work work
+Z2 tCvgOpt 0
+n@_opt
+OL;O;10.6c;65
+vadd_sub_4
+R1
+!i10b 1
+!s100 j7_8jcV3WoOWBFe_CPZZJ3
+IXP[n1hKFSk1:Y8VKjSIFL3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1797408973
+8../rtl/add_sub_4.v
+F../rtl/add_sub_4.v
+L0 9
+Z5 OL;L;10.6c;65
+r1
+!s85 0
+31
+Z6 !s108 1797409019.000000
+Z7 !s107 ../tb/tb_add_sub_plan_coverage.v|../rtl/add_sub_4.v|
+Z8 !s90 -reportprogress|300|+define+BUG|../rtl/add_sub_4.v|../tb/tb_add_sub_plan_coverage.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 !s92 +define+BUG -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vtb_add_sub_plan_coverage
+R1
+!i10b 1
+!s100 QOIdZO7<NhJj@LCUOOVU_3
+I@XJC;<JzMLe[OPm6W3_F<2
+R3
+R0
+R4
+8../tb/tb_add_sub_plan_coverage.v
+F../tb/tb_add_sub_plan_coverage.v
+L0 16
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R2
